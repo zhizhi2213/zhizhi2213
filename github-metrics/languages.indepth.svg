@@ -16,16 +16,16 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 12.3mb of code in 788 edited files across 226 commits</small>
+                <small>estimation from 16.1mb of code in 812 edited files across 228 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="288.2026413975168" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="288.2026413975168" y="0" width="84.46922702324679" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="372.6718684207636" y="0" width="56.80384309791185" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="429.47571151867544" y="0" width="30.524288481324575" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="325.4690299910303" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="325.4690299910303" y="0" width="91.94168912389969" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="417.41071911493003" y="0" width="25.464751581830313" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="442.8754706967604" y="0" width="17.124529303239648" height="8" fill="#4F5D95"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,24 +37,10 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>4.82k lines</div>
-                                <div>855 kB</div>
+                                <div>4.98k lines</div>
+                                <div>3.20 MB</div>
                             </small>
                         </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#4F5D95" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                PHP
-                            </div>
-                            <small>
-                                <div>5.68k lines</div>
-                                <div>168 kB</div>
-                            </small>
-                        </div>
-                    </section>
-                    <section>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -67,16 +53,30 @@
                                 <div>250 kB</div>
                             </small>
                         </div>
+                    </section>
+                    <section>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                     <path fill="#ededed" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                TSX
+                                V
                             </div>
                             <small>
-                                <div>2.02k lines</div>
-                                <div>90.6 kB</div>
+                                <div>416 lines</div>
+                                <div>905 kB</div>
+                            </small>
+                        </div>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#4F5D95" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                PHP
+                            </div>
+                            <small>
+                                <div>5.68k lines</div>
+                                <div>168 kB</div>
                             </small>
                         </div>
                     </section>
